@@ -1,0 +1,16 @@
+# General
+.git/
+
+# Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/**/build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+# Android / IntelliJ
+.gradle/
+.idea/
+local.properties
+**/build/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Kotlin / Java
+*.iml
+
+# Logs
+*.log

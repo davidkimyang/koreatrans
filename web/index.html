@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K-Translate Camera</title>
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --ink: #172019;
+      --accent: #d95f33;
+      --accent-soft: #f3b08d;
+      --panel: rgba(255,255,255,0.72);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at top left, #ffe1c7 0, transparent 35%),
+        linear-gradient(180deg, #f6f0e8 0%, #ded6c7 100%);
+      color: var(--ink);
+    }
+    .wrap {
+      width: min(1100px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0 72px;
+    }
+    .hero {
+      display: grid;
+      gap: 24px;
+      grid-template-columns: 1.2fr 0.8fr;
+      align-items: center;
+      min-height: 72vh;
+    }
+    .eyebrow {
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 12px;
+      color: #7b4b37;
+    }
+    h1 {
+      font-size: clamp(42px, 8vw, 88px);
+      line-height: 0.95;
+      margin: 12px 0 16px;
+    }
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      max-width: 60ch;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid rgba(23, 32, 25, 0.08);
+      border-radius: 28px;
+      padding: 22px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 18px 60px rgba(44, 32, 12, 0.12);
+    }
+    .phone {
+      aspect-ratio: 9 / 18;
+      border-radius: 34px;
+      padding: 18px;
+      background: linear-gradient(180deg, #1c2520 0%, #2d3c2d 100%);
+      color: white;
+      display: grid;
+      gap: 14px;
+    }
+    .screen {
+      flex: 1;
+      min-height: 420px;
+      border-radius: 24px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+      position: relative;
+      overflow: hidden;
+    }
+    .screen::after {
+      content: "±èÄ¡Âî°³ / Kimchi stew";
+      position: absolute;
+      left: 18px;
+      bottom: 18px;
+      right: 18px;
+      background: rgba(0,0,0,0.45);
+      border-radius: 18px;
+      padding: 16px;
+      font-size: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 32px;
+    }
+    @media (max-width: 820px) {
+      .hero, .grid { grid-template-columns: 1fr; }
+      .wrap { padding-top: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Travel translation for Korea</div>
+        <h1>Read menus and signs instantly.</h1>
+        <p>Point your camera at Korean restaurant menus, storefront signs, and printed notices. K-Translate Camera detects Korean text and shows fast translations in English, Japanese, and Simplified Chinese.</p>
+        <a class="cta" href="#features">View MVP features</a>
+      </div>
+      <div class="card phone">
+        <div>Live translation preview</div>
+        <div class="screen"></div>
+        <div>Languages: EN / JP / CN</div>
+      </div>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="card"><strong>Camera-first UX</strong><p>Open the app and scan printed Korean text without typing.</p></div>
+      <div class="card"><strong>Near real-time OCR</strong><p>Detect Korean text from menus and signs with throttled frame processing.</p></div>
+      <div class="card"><strong>Clear result panel</strong><p>Show original Korean and translated text together for quick comparison.</p></div>
+    </section>
+  </main>
+</body>
+</html>
